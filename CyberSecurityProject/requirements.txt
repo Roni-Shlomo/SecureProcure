@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+cryptography
+numpy<2
+joblib
+scikit-learn==1.6.1
+sentence-transformers
+bcrypt==4.0.1
+python-dotenv
